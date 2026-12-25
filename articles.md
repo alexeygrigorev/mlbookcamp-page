@@ -73,6 +73,7 @@ These articles are based on the core concepts from the book
 
 #### Kubernetes and Kubeflow
 
+* [Setting up a Kubernetes Cluster Locally](/article/local-k8s)
 * [Creating an EKS Cluster](/article/eks)
 * [Creating a KFServing Cluster on EKS](/article/kfserving-eks-install)
 * [KFServing Transformers](/article/kfserving-transformers)
