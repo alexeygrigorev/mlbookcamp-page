@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" role="img" aria-labelledby="title desc">
+  <title id="title">Ports of the EC2 instance</title>
+  <desc id="desc">The security group opens port 22 for SSH and port 8888 for Jupyter Notebook, so both can be reached from your computer.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#7c3aed"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#2563eb"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#c2410c"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#15803d"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#dc2626"/></marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#64748b"/></marker>
+    <symbol id="icon-browser" viewBox="0 0 32 22">
+        <rect x="1" y="1.5" width="30" height="19" rx="2.25" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M1.5 6.5h29" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="4" cy="4" r=".48" fill="currentColor"/>
+        <circle cx="6.2" cy="4" r=".48" fill="currentColor"/>
+        <circle cx="8.4" cy="4" r=".48" fill="currentColor"/>
+        <rect x="12" y="3.3" width="15" height="1.5" rx=".75" fill="currentColor" opacity=".35"/>
+      </symbol>
+    <symbol id="icon-document" viewBox="0 0 24 24">
+        <path d="M6 2h8l4 4v16H6Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M14 2v5h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </symbol>
+    <symbol id="icon-shell" viewBox="0 0 24 24">
+        <path d="m4 7 5 5-5 5M12 17h8" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    <symbol id="icon-terminal" viewBox="0 0 24 24">
+        <rect x="2.5" y="3" width="19" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.35"/>
+        <path d="M3 7.5h18" fill="none" stroke="currentColor" stroke-width="1.35"/>
+        <circle cx="5.5" cy="5.25" r=".75" fill="currentColor"/>
+        <circle cx="8" cy="5.25" r=".75" fill="currentColor"/>
+        <path d="m7 12 3 2.5-3 2.5M12.5 17h4.5" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    <style>
+      text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172033; }
+      .node rect { stroke-width: 2; }
+      .node-boundary rect { stroke-width: 2; stroke-dasharray: 8 8; }
+      .boundary-title { font-size: 16px; font-weight: 750; text-anchor: start; }
+      .node-title { font-weight: 750; text-anchor: middle; }
+      .node-title.icon-copy { text-anchor: start; }
+      .node-subtitle { font-weight: 500; fill: #475569; text-anchor: middle; }
+      .eyebrow { font-weight: 750; letter-spacing: 1px; fill: #475569; text-anchor: middle; }
+      .mention-icon { font-size: 27px; font-weight: 750; text-anchor: middle; }
+      .standalone-mention { font-size: 52px; font-weight: 750; text-anchor: middle; }
+      .icon-node-title { font-size: 16px; font-weight: 750; text-anchor: middle; }
+      .edge { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .edge-label rect { stroke-width: 2; }
+      .edge-label text { font-size: 14px; font-weight: 750; text-anchor: middle; dominant-baseline: central; }
+      .divider { stroke: #cbd5e1; stroke-width: 2; stroke-dasharray: 6 8; stroke-linecap: round; }
+      .center-annotation { fill: #f1f5f9; stroke: none; }
+      .center-title { font-weight: 800; letter-spacing: 0.08em; fill: #334155; text-anchor: middle; }
+      .center-detail { font-weight: 600; fill: #475569; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="740" height="340" fill="#ffffff"/>
+
+  <g class="node-boundary node-blue" transform="translate(20 20)">
+    <rect width="230" height="300" rx="22" fill="none" stroke="#2563eb"/>
+    <text class="boundary-title" x="20" y="31">Your computer</text>
+  </g>
+  <g class="node-boundary node-blue" transform="translate(490 20)">
+    <rect width="230" height="300" rx="22" fill="none" stroke="#2563eb"/>
+    <text class="boundary-title" x="20" y="31">EC2 instance</text>
+  </g>
+  <path class="edge-boundary-halo" d="M230 120L510 120" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="edge" d="M230 120L510 120" stroke="#64748b" marker-end="url(#arrow-gray)"/>
+  <g class="edge-label" transform="translate(370 120)">
+    <rect x="-65.63" y="-16" width="131.27" height="32" rx="16.0" fill="#ffffff" stroke="#64748b"/>
+    <text fill="#64748b">SSH · port 22</text>
+  </g>
+  <path class="edge-boundary-halo" d="M230 250L510 250" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="edge" d="M230 250L510 250" stroke="#64748b" marker-end="url(#arrow-gray)"/>
+  <g class="edge-label" transform="translate(370 250)">
+    <rect x="-50.56" y="-16" width="101.13" height="32" rx="16.0" fill="#ffffff" stroke="#64748b"/>
+    <text fill="#64748b">Port 8888</text>
+  </g>
+
+  <g class="node node-blue" transform="translate(40 75)" filter="url(#shadow)">
+    <rect width="190" height="90" rx="18" fill="#eff6ff" stroke="#2563eb"/>
+    <use href="#icon-terminal" x="16" y="25.5" width="34" height="34" color="#2563eb"/>
+    <text class="node-title icon-copy" x="62" y="49.7" font-size="20">Terminal</text>
+  </g>
+  <g class="node node-blue" transform="translate(40 205)" filter="url(#shadow)">
+    <rect width="190" height="90" rx="18" fill="#eff6ff" stroke="#2563eb"/>
+    <use href="#icon-browser" x="16" y="25.5" width="34" height="34" color="#2563eb"/>
+    <text class="node-title icon-copy" x="62" y="49.7" font-size="20">Browser</text>
+  </g>
+  <g class="node node-amber" transform="translate(510 75)" filter="url(#shadow)">
+    <rect width="190" height="90" rx="18" fill="#fff7ed" stroke="#c2410c"/>
+    <use href="#icon-shell" x="16" y="25.5" width="34" height="34" color="#c2410c"/>
+    <text class="node-title icon-copy" x="62" y="49.7" font-size="20">Ubuntu</text>
+  </g>
+  <g class="node node-amber" transform="translate(510 205)" filter="url(#shadow)">
+    <rect width="190" height="90" rx="18" fill="#fff7ed" stroke="#c2410c"/>
+    <use href="#icon-document" x="16" y="25.5" width="34" height="34" color="#c2410c"/>
+    <text class="node-title icon-copy" x="62" y="49.7" font-size="20">Jupyter</text>
+  </g>
+</svg>

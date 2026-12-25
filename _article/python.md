@@ -7,8 +7,6 @@ layout: article
 
 ---
 
-<img class="img-fluid" src="/img/articles/python/python_logo.png">
-
 This article covers the basics of Python:
 
 *   Syntax: variables and control-flow structures
@@ -52,7 +50,7 @@ It prints:
 To execute the code, you can put each code snippet in a cell of Jupyter Notebook and then execute it: press the “Run” button, or use “Shift+Enter” hotkey.
 
 
-<img class="img-fluid" src="/img/articles/python/code1.png">
+{% include figure.html type="screenshot" src="/img/articles/python/code1.png" alt="Two cells with Python code in Jupyter Notebook" %}
 
 
 When we pass multiple arguments to `print`, like in the example above, it adds a space between each arguments when printing.
@@ -562,7 +560,7 @@ last3 = numbers[2:]
 The list `last3` will contain the last three elements: `[3, 5, 7]` .
 
 
-<img class="img-fluid" src="/img/articles/python/b_slicing.svg">
+{% include figure.html src="/img/articles/python/slicing.svg" alt="The start index is included in the slice and the end index is not, so numbers[1:3] takes the elements with indexes 1 and 2." %}
 
 
 

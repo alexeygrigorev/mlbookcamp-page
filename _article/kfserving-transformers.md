@@ -24,7 +24,7 @@ In KFServing, transformers sit between the client and the model
 and do the transformation. The client will only need to supply the URLs
 for the images.
 
-<img src="/img/articles/kubeflow/transformer.png" />
+{% include figure.html src="/img/articles/kubeflow/transformer.svg" alt="The transformer converts the image URL to numbers before the model sees it, and turns the raw predictions into labels on the way back to the client." %}
 
 
 In the transformer:

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="300" viewBox="0 0 740 300" role="img" aria-labelledby="title desc">
+  <title id="title">Root account and user in AWS</title>
+  <desc id="desc">The root account is used only to create a less powerful user, and this user works with AWS through the console and the CLI.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#7c3aed"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#2563eb"/></marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#c2410c"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#15803d"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#dc2626"/></marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#64748b"/></marker>
+    <symbol id="icon-browser" viewBox="0 0 32 22">
+        <rect x="1" y="1.5" width="30" height="19" rx="2.25" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M1.5 6.5h29" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="4" cy="4" r=".48" fill="currentColor"/>
+        <circle cx="6.2" cy="4" r=".48" fill="currentColor"/>
+        <circle cx="8.4" cy="4" r=".48" fill="currentColor"/>
+        <rect x="12" y="3.3" width="15" height="1.5" rx=".75" fill="currentColor" opacity=".35"/>
+      </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 2.5 20 6v5.5c0 5-3.1 8.6-8 10-4.9-1.4-8-5-8-10V6Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="m8.5 12 2.2 2.2 4.8-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    <symbol id="icon-terminal" viewBox="0 0 24 24">
+        <rect x="2.5" y="3" width="19" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.35"/>
+        <path d="M3 7.5h18" fill="none" stroke="currentColor" stroke-width="1.35"/>
+        <circle cx="5.5" cy="5.25" r=".75" fill="currentColor"/>
+        <circle cx="8" cy="5.25" r=".75" fill="currentColor"/>
+        <path d="m7 12 3 2.5-3 2.5M12.5 17h4.5" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M4 22c.6-5 3.3-7 8-7s7.4 2 8 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </symbol>
+    <style>
+      text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172033; }
+      .node rect { stroke-width: 2; }
+      .node-boundary rect { stroke-width: 2; stroke-dasharray: 8 8; }
+      .boundary-title { font-size: 16px; font-weight: 750; text-anchor: start; }
+      .node-title { font-weight: 750; text-anchor: middle; }
+      .node-title.icon-copy { text-anchor: start; }
+      .node-subtitle { font-weight: 500; fill: #475569; text-anchor: middle; }
+      .eyebrow { font-weight: 750; letter-spacing: 1px; fill: #475569; text-anchor: middle; }
+      .mention-icon { font-size: 27px; font-weight: 750; text-anchor: middle; }
+      .standalone-mention { font-size: 52px; font-weight: 750; text-anchor: middle; }
+      .icon-node-title { font-size: 16px; font-weight: 750; text-anchor: middle; }
+      .edge { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .edge-label rect { stroke-width: 2; }
+      .edge-label text { font-size: 14px; font-weight: 750; text-anchor: middle; dominant-baseline: central; }
+      .divider { stroke: #cbd5e1; stroke-width: 2; stroke-dasharray: 6 8; stroke-linecap: round; }
+      .center-annotation { fill: #f1f5f9; stroke: none; }
+      .center-title { font-weight: 800; letter-spacing: 0.08em; fill: #334155; text-anchor: middle; }
+      .center-detail { font-weight: 600; fill: #475569; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="740" height="300" fill="#ffffff"/>
+
+  <path class="edge" d="M235 150L285 150" stroke="#64748b" marker-end="url(#arrow-gray)"/>
+  <path class="edge" d="M455 150H480V75H505" stroke="#64748b" marker-end="url(#arrow-gray)"/>
+  <path class="edge" d="M455 150H480V225H505" stroke="#64748b" marker-end="url(#arrow-gray)"/>
+
+  <g class="node node-gray" transform="translate(20 105)" filter="url(#shadow)">
+    <rect width="215" height="90" rx="18" fill="#f8fafc" stroke="#64748b"/>
+    <use href="#icon-shield" x="16" y="25.5" width="34" height="34" color="#64748b"/>
+    <text class="node-title icon-copy" x="62" y="48.98" font-size="18">Root account</text>
+  </g>
+  <g class="node node-blue" transform="translate(285 105)" filter="url(#shadow)">
+    <rect width="170" height="90" rx="18" fill="#eff6ff" stroke="#2563eb"/>
+    <use href="#icon-user" x="16" y="25.5" width="34" height="34" color="#2563eb"/>
+    <text class="node-title icon-copy" x="62" y="48.98" font-size="18">IAM user</text>
+  </g>
+  <g class="node node-purple" transform="translate(505 30)" filter="url(#shadow)">
+    <rect width="215" height="90" rx="18" fill="#f5f3ff" stroke="#7c3aed"/>
+    <use href="#icon-browser" x="16" y="15" width="34" height="34" color="#7c3aed"/>
+    <text class="node-title icon-copy" x="62" y="38.48" font-size="18">AWS Console</text>
+    <text class="node-subtitle" x="107.5" y="70" font-size="16">Password</text>
+  </g>
+  <g class="node node-purple" transform="translate(505 180)" filter="url(#shadow)">
+    <rect width="215" height="90" rx="18" fill="#f5f3ff" stroke="#7c3aed"/>
+    <use href="#icon-terminal" x="16" y="15" width="34" height="34" color="#7c3aed"/>
+    <text class="node-title icon-copy" x="62" y="38.48" font-size="18">AWS CLI</text>
+    <text class="node-subtitle" x="107.5" y="70" font-size="16">Access key</text>
+  </g>
+</svg>

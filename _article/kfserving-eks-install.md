@@ -87,11 +87,11 @@ kubernetes   ClusterIP   10.100.0.1   <none>        443/TCP   6m17s
 Go to "Route 53", create a hosted zone. Put any subdomain there. For
 example, "kubeflow.mlbookcamp.com":
 
-<img src="/img/articles/kubeflow/image2.png" />
+{% include figure.html type="screenshot" src="/img/articles/kubeflow/image2.png" alt="Creating a hosted zone for kubeflow.mlbookcamp.com in Route 53" %}
 
 When it’s created, note the NS record:
 
-<img src="/img/articles/kubeflow/image4.png" />
+{% include figure.html type="screenshot" src="/img/articles/kubeflow/image4.png" alt="NS record of the new hosted zone" %}
 
 Here they are:
 
@@ -104,7 +104,7 @@ Now configure it in your domain provider. Go to DNS settings of your
 domain provider (e.g. GoDaddy). Create a new NS (Namespace) record for
 each:
 
-<img src="/img/articles/kubeflow/image1.png" />
+{% include figure.html type="screenshot" src="/img/articles/kubeflow/image1.png" alt="Creating a nameserver record at the domain provider" %}
 
 
 ## Configuring Certificate Manager
@@ -118,14 +118,14 @@ the “DNS validation method”.
 Click “request” and then, in the next step, click on the domain name,
 and then click “Create record in Route 53”.
 
-<img src="/img/articles/kubeflow/image3.png" />
+{% include figure.html type="screenshot" src="/img/articles/kubeflow/image3.png" alt="DNS validation of the certificate with the Create record in Route 53 button" %}
 
 Validating the certificate should be fast (1-2 minutes), but may take
 more time (up to 30 minutes).
 
 Take a note of the certificate’s ARN. We’ll need it for the next step.
 
-<img src="/img/articles/kubeflow/image6.png" />
+{% include figure.html type="screenshot" src="/img/articles/kubeflow/image6.png" alt="Certificate details with the ARN" %}
 
 ## Install KFServing
 
@@ -191,7 +191,7 @@ Go to EC2, select “Load Balancers'', find the load balancer created by
 Istio. If you have multiple load balancers, look for the one with tag
 “tag:kubernetes.io/cluster/ml-bookcamp-eks : owned”
 
-<img src="/img/articles/kubeflow/image5.png" />
+{% include figure.html type="screenshot" src="/img/articles/kubeflow/image5.png" alt="Load balancer details with the DNS name" %}
 
 Copy its DNS name.
 
@@ -202,9 +202,11 @@ create a new CNAME record:
   - Record type: `CNAME`
   - Value: the DNS name of the load balancer
 
-<img src="/img/articles/kubeflow/image7.png" />
+{% include figure.html type="screenshot" src="/img/articles/kubeflow/image7.png" alt="Creating a CNAME record that points to the load balancer" %}
 
 Now this domain can be used by KF-Serving.
+
+{% include figure.html src="/img/articles/kubeflow/request.svg" alt="Route 53 points the domain to the load balancer, the load balancer passes requests to Istio in the cluster, and Istio passes them to the model, which was loaded from S3." %}
 
 
 ## Deploying a test model to KFServing

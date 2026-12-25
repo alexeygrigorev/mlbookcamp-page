@@ -71,6 +71,8 @@ Fargate might be better, but the setup process is more complex.
 It should also create a config file in `~/.kube/config`. You should be
 able to use kubectl now to connect to the cluster
 
+{% include figure.html src="/img/articles/k8s/eks-tools.svg" alt="Eksctl creates the EKS cluster and writes the config file, and kubectl reads this file to connect to the cluster." %}
+
 Check that the config works:
 
 ```bash
