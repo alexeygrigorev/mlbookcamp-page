@@ -4,6 +4,7 @@ title: CRISP-DM
 description: CRISP-DM — a framework for organizing machine learning projects
 image: img/articles/cover/crisp-dm-new.jpg
 layout: article
+redirect_to: https://mlwiki.org/CRISP-DM
 
 ---
 
