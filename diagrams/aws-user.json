@@ -1,0 +1,74 @@
+{
+  "title": "Root account and user in AWS",
+  "description": "The root account is used only to create a less powerful user, and this user works with AWS through the console and the CLI.",
+  "canvas": {
+    "width": 740,
+    "height": 300,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "type": "manual",
+    "card_width": 180,
+    "card_height": 90
+  },
+  "nodes": [
+    {
+      "id": "root",
+      "title": "Root account",
+      "color": "gray",
+      "x": 20,
+      "y": 105,
+      "icon": "shield",
+      "width": 215
+    },
+    {
+      "id": "user",
+      "title": "IAM user",
+      "color": "blue",
+      "x": 285,
+      "y": 105,
+      "icon": "user",
+      "width": 170
+    },
+    {
+      "id": "console",
+      "title": "AWS Console",
+      "color": "purple",
+      "x": 505,
+      "y": 30,
+      "icon": "browser",
+      "subtitle": "Password",
+      "width": 215
+    },
+    {
+      "id": "cli",
+      "title": "AWS CLI",
+      "color": "purple",
+      "x": 505,
+      "y": 180,
+      "icon": "terminal",
+      "subtitle": "Access key",
+      "width": 215
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "to": "user"
+    },
+    {
+      "from": "user",
+      "to": "console",
+      "route": "orthogonal",
+      "from_anchor": "right",
+      "to_anchor": "left"
+    },
+    {
+      "from": "user",
+      "to": "cli",
+      "route": "orthogonal",
+      "from_anchor": "right",
+      "to_anchor": "left"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "title": "Slicing a list",
+  "description": "The start index is included in the slice and the end index is not, so numbers[1:3] takes the elements with indexes 1 and 2.",
+  "canvas": {
+    "width": 740,
+    "height": 320,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "type": "grid",
+    "card_width": 62,
+    "card_height": 54,
+    "column_gap": 12,
+    "row_gap": 14
+  },
+  "nodes": [
+    {
+      "id": "ix",
+      "title": "Index",
+      "row": 0,
+      "column": 0,
+      "color": "gray",
+      "width": 150,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "i0",
+      "title": "0",
+      "row": 0,
+      "column": 1,
+      "color": "gray",
+      "width": 62,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "i1",
+      "title": "1",
+      "row": 0,
+      "column": 2,
+      "color": "gray",
+      "width": 62,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "i2",
+      "title": "2",
+      "row": 0,
+      "column": 3,
+      "color": "gray",
+      "width": 62,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "i3",
+      "title": "3",
+      "row": 0,
+      "column": 4,
+      "color": "gray",
+      "width": 62,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "i4",
+      "title": "4",
+      "row": 0,
+      "column": 5,
+      "color": "gray",
+      "width": 62,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "l1",
+      "title": "numbers[1:3]",
+      "row": 1,
+      "column": 0,
+      "color": "gray",
+      "width": 150,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "c10",
+      "title": "1",
+      "row": 1,
+      "column": 1,
+      "color": "gray",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c11",
+      "title": "2",
+      "row": 1,
+      "column": 2,
+      "color": "blue",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c12",
+      "title": "3",
+      "row": 1,
+      "column": 3,
+      "color": "blue",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c13",
+      "title": "5",
+      "row": 1,
+      "column": 4,
+      "color": "gray",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c14",
+      "title": "7",
+      "row": 1,
+      "column": 5,
+      "color": "gray",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "r1",
+      "title": "[2, 3]",
+      "row": 1,
+      "column": 6,
+      "color": "blue",
+      "width": 120,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "l2",
+      "title": "numbers[:3]",
+      "row": 2,
+      "column": 0,
+      "color": "gray",
+      "width": 150,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "c20",
+      "title": "1",
+      "row": 2,
+      "column": 1,
+      "color": "blue",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c21",
+      "title": "2",
+      "row": 2,
+      "column": 2,
+      "color": "blue",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c22",
+      "title": "3",
+      "row": 2,
+      "column": 3,
+      "color": "blue",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c23",
+      "title": "5",
+      "row": 2,
+      "column": 4,
+      "color": "gray",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c24",
+      "title": "7",
+      "row": 2,
+      "column": 5,
+      "color": "gray",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "r2",
+      "title": "[1, 2, 3]",
+      "row": 2,
+      "column": 6,
+      "color": "blue",
+      "width": 120,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "l3",
+      "title": "numbers[2:]",
+      "row": 3,
+      "column": 0,
+      "color": "gray",
+      "width": 150,
+      "height": 54,
+      "variant": "plain"
+    },
+    {
+      "id": "c30",
+      "title": "1",
+      "row": 3,
+      "column": 1,
+      "color": "gray",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c31",
+      "title": "2",
+      "row": 3,
+      "column": 2,
+      "color": "gray",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c32",
+      "title": "3",
+      "row": 3,
+      "column": 3,
+      "color": "blue",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c33",
+      "title": "5",
+      "row": 3,
+      "column": 4,
+      "color": "blue",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "c34",
+      "title": "7",
+      "row": 3,
+      "column": 5,
+      "color": "blue",
+      "width": 62,
+      "height": 54
+    },
+    {
+      "id": "r3",
+      "title": "[3, 5, 7]",
+      "row": 3,
+      "column": 6,
+      "color": "blue",
+      "width": 120,
+      "height": 54,
+      "variant": "plain"
+    }
+  ],
+  "edges": []
+}

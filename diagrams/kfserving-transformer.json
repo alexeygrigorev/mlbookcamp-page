@@ -1,0 +1,97 @@
+{
+  "title": "A KFServing transformer",
+  "description": "The transformer converts the image URL to numbers before the model sees it, and turns the raw predictions into labels on the way back to the client.",
+  "canvas": {
+    "width": 740,
+    "height": 340,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "type": "manual",
+    "card_width": 180,
+    "card_height": 90
+  },
+  "nodes": [
+    {
+      "id": "t",
+      "title": "Transformer",
+      "variant": "boundary",
+      "x": 230,
+      "y": 20,
+      "width": 280,
+      "height": 300
+    },
+    {
+      "id": "client",
+      "title": "Client",
+      "color": "blue",
+      "x": 10,
+      "y": 140,
+      "icon": "user",
+      "width": 160,
+      "height": 80
+    },
+    {
+      "id": "pre",
+      "title": "Pre-processing",
+      "color": "purple",
+      "x": 250,
+      "y": 70,
+      "icon": "settings",
+      "subtitle": "URL to numbers",
+      "width": 240,
+      "height": 90
+    },
+    {
+      "id": "post",
+      "title": "Post-processing",
+      "color": "purple",
+      "x": 250,
+      "y": 205,
+      "icon": "settings",
+      "subtitle": "Scores to labels",
+      "width": 240,
+      "height": 90
+    },
+    {
+      "id": "model",
+      "title": "Model",
+      "color": "amber",
+      "x": 570,
+      "y": 140,
+      "icon": "container",
+      "width": 160,
+      "height": 80
+    }
+  ],
+  "edges": [
+    {
+      "from": "client",
+      "to": "pre",
+      "from_anchor": "top",
+      "to_anchor": "left",
+      "route": "orthogonal"
+    },
+    {
+      "from": "pre",
+      "to": "model",
+      "from_anchor": "right",
+      "to_anchor": "top",
+      "route": "orthogonal"
+    },
+    {
+      "from": "model",
+      "to": "post",
+      "from_anchor": "bottom",
+      "to_anchor": "right",
+      "route": "orthogonal"
+    },
+    {
+      "from": "post",
+      "to": "client",
+      "from_anchor": "left",
+      "to_anchor": "bottom",
+      "route": "orthogonal"
+    }
+  ]
+}

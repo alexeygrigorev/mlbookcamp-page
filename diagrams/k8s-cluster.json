@@ -1,0 +1,126 @@
+{
+  "title": "A request inside a Kubernetes cluster",
+  "description": "The client reaches the Gateway service through the ingress, and the service routes each request to one of three pods that live on two nodes.",
+  "canvas": {
+    "width": 740,
+    "height": 680,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "type": "manual",
+    "card_width": 180,
+    "card_height": 90
+  },
+  "nodes": [
+    {
+      "id": "cluster",
+      "title": "Kubernetes cluster",
+      "variant": "boundary",
+      "x": 20,
+      "y": 130,
+      "width": 700,
+      "height": 530
+    },
+    {
+      "id": "n1",
+      "title": "Node 1",
+      "variant": "boundary",
+      "x": 40,
+      "y": 485,
+      "width": 430,
+      "height": 155
+    },
+    {
+      "id": "n2",
+      "title": "Node 2",
+      "variant": "boundary",
+      "x": 490,
+      "y": 485,
+      "width": 210,
+      "height": 155
+    },
+    {
+      "id": "client",
+      "title": "Client",
+      "color": "blue",
+      "x": 280,
+      "y": 20,
+      "icon": "user"
+    },
+    {
+      "id": "ingress",
+      "title": "Ingress",
+      "color": "purple",
+      "x": 280,
+      "y": 180,
+      "icon": "api"
+    },
+    {
+      "id": "service",
+      "title": "Service",
+      "color": "purple",
+      "x": 280,
+      "y": 310,
+      "icon": "websocket",
+      "subtitle": "Gateway"
+    },
+    {
+      "id": "a",
+      "title": "Pod A",
+      "color": "amber",
+      "x": 60,
+      "y": 540,
+      "icon": "container",
+      "width": 170,
+      "height": 80
+    },
+    {
+      "id": "b",
+      "title": "Pod B",
+      "color": "amber",
+      "x": 285,
+      "y": 540,
+      "icon": "container",
+      "width": 170,
+      "height": 80
+    },
+    {
+      "id": "d",
+      "title": "Pod D",
+      "color": "amber",
+      "x": 510,
+      "y": 540,
+      "icon": "container",
+      "width": 170,
+      "height": 80
+    }
+  ],
+  "edges": [
+    {
+      "from": "client",
+      "to": "ingress"
+    },
+    {
+      "from": "ingress",
+      "to": "service"
+    },
+    {
+      "from": "service",
+      "to": "a",
+      "route": "orthogonal",
+      "from_anchor": "bottom",
+      "to_anchor": "top"
+    },
+    {
+      "from": "service",
+      "to": "d",
+      "route": "orthogonal",
+      "from_anchor": "bottom",
+      "to_anchor": "top"
+    },
+    {
+      "from": "service",
+      "to": "b"
+    }
+  ]
+}

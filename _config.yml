@@ -8,6 +8,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - previews/
+  - diagrams/
 
 collections:
   course:

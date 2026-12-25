@@ -1,0 +1,96 @@
+{
+  "title": "Gateway and TF Serving in one cluster",
+  "description": "The client calls the Gateway service, the Gateway pod prepares the image and calls the TF Serving service, and the TF Serving pod runs the model.",
+  "canvas": {
+    "width": 740,
+    "height": 440,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "type": "manual",
+    "card_width": 180,
+    "card_height": 90
+  },
+  "nodes": [
+    {
+      "id": "cluster",
+      "title": "Kubernetes cluster",
+      "variant": "boundary",
+      "x": 190,
+      "y": 20,
+      "width": 530,
+      "height": 400
+    },
+    {
+      "id": "client",
+      "title": "Client",
+      "color": "blue",
+      "x": 10,
+      "y": 90,
+      "icon": "user",
+      "width": 150,
+      "height": 90
+    },
+    {
+      "id": "gs",
+      "title": "Service",
+      "color": "purple",
+      "x": 220,
+      "y": 90,
+      "icon": "websocket",
+      "subtitle": "Port 80",
+      "width": 190
+    },
+    {
+      "id": "gp",
+      "title": "Gateway",
+      "color": "amber",
+      "x": 490,
+      "y": 90,
+      "icon": "container",
+      "subtitle": "Prepares the image",
+      "width": 210
+    },
+    {
+      "id": "ts",
+      "title": "Service",
+      "color": "purple",
+      "x": 220,
+      "y": 290,
+      "icon": "websocket",
+      "subtitle": "Port 8500",
+      "width": 190
+    },
+    {
+      "id": "tp",
+      "title": "TF Serving",
+      "color": "amber",
+      "x": 490,
+      "y": 290,
+      "icon": "container",
+      "subtitle": "Runs the model",
+      "width": 210
+    }
+  ],
+  "edges": [
+    {
+      "from": "client",
+      "to": "gs"
+    },
+    {
+      "from": "gs",
+      "to": "gp"
+    },
+    {
+      "from": "gp",
+      "to": "ts",
+      "route": "orthogonal",
+      "from_anchor": "bottom",
+      "to_anchor": "top"
+    },
+    {
+      "from": "ts",
+      "to": "tp"
+    }
+  ]
+}

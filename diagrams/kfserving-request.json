@@ -1,0 +1,105 @@
+{
+  "title": "How a request gets to a model in KFServing",
+  "description": "Route 53 points the domain to the load balancer, the load balancer passes requests to Istio in the cluster, and Istio passes them to the model, which was loaded from S3.",
+  "canvas": {
+    "width": 740,
+    "height": 400,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "type": "manual",
+    "card_width": 180,
+    "card_height": 90
+  },
+  "nodes": [
+    {
+      "id": "cluster",
+      "title": "EKS cluster",
+      "variant": "boundary",
+      "x": 500,
+      "y": 20,
+      "width": 220,
+      "height": 360
+    },
+    {
+      "id": "client",
+      "title": "Client",
+      "color": "blue",
+      "x": 20,
+      "y": 80,
+      "icon": "user",
+      "width": 170
+    },
+    {
+      "id": "lb",
+      "title": "Load balancer",
+      "color": "purple",
+      "x": 220,
+      "y": 80,
+      "icon": "aws",
+      "width": 230
+    },
+    {
+      "id": "istio",
+      "title": "Istio",
+      "color": "purple",
+      "x": 525,
+      "y": 80,
+      "icon": "api",
+      "width": 170
+    },
+    {
+      "id": "dns",
+      "title": "Route 53",
+      "color": "green",
+      "x": 20,
+      "y": 250,
+      "icon": "aws",
+      "subtitle": "Your subdomain",
+      "width": 170
+    },
+    {
+      "id": "s3",
+      "title": "S3",
+      "color": "green",
+      "x": 220,
+      "y": 250,
+      "icon": "volume",
+      "subtitle": "Model files",
+      "width": 230
+    },
+    {
+      "id": "model",
+      "title": "Model",
+      "color": "amber",
+      "x": 525,
+      "y": 250,
+      "icon": "container",
+      "subtitle": "KFServing",
+      "width": 170
+    }
+  ],
+  "edges": [
+    {
+      "from": "client",
+      "to": "lb"
+    },
+    {
+      "from": "lb",
+      "to": "istio"
+    },
+    {
+      "from": "istio",
+      "to": "model"
+    },
+    {
+      "from": "s3",
+      "to": "model"
+    },
+    {
+      "from": "dns",
+      "to": "client",
+      "dashed": true
+    }
+  ]
+}

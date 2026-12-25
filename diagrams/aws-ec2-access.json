@@ -1,0 +1,82 @@
+{
+  "title": "Ports of the EC2 instance",
+  "description": "The security group opens port 22 for SSH and port 8888 for Jupyter Notebook, so both can be reached from your computer.",
+  "canvas": {
+    "width": 740,
+    "height": 340,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "type": "manual",
+    "card_width": 180,
+    "card_height": 90
+  },
+  "nodes": [
+    {
+      "id": "pc",
+      "title": "Your computer",
+      "variant": "boundary",
+      "x": 20,
+      "y": 20,
+      "width": 230,
+      "height": 300
+    },
+    {
+      "id": "ec2",
+      "title": "EC2 instance",
+      "variant": "boundary",
+      "x": 490,
+      "y": 20,
+      "width": 230,
+      "height": 300
+    },
+    {
+      "id": "term",
+      "title": "Terminal",
+      "color": "blue",
+      "x": 40,
+      "y": 75,
+      "icon": "terminal",
+      "width": 190
+    },
+    {
+      "id": "br",
+      "title": "Browser",
+      "color": "blue",
+      "x": 40,
+      "y": 205,
+      "icon": "browser",
+      "width": 190
+    },
+    {
+      "id": "sh",
+      "title": "Ubuntu",
+      "color": "amber",
+      "x": 510,
+      "y": 75,
+      "icon": "shell",
+      "width": 190
+    },
+    {
+      "id": "jp",
+      "title": "Jupyter",
+      "color": "amber",
+      "x": 510,
+      "y": 205,
+      "icon": "document",
+      "width": 190
+    }
+  ],
+  "edges": [
+    {
+      "from": "term",
+      "to": "sh",
+      "label": "SSH · port 22"
+    },
+    {
+      "from": "br",
+      "to": "jp",
+      "label": "Port 8888"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "How eksctl and kubectl work with a cluster",
+  "description": "Eksctl creates the EKS cluster and writes the config file, and kubectl reads this file to connect to the cluster.",
+  "canvas": {
+    "width": 740,
+    "height": 360,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "type": "manual",
+    "card_width": 180,
+    "card_height": 90
+  },
+  "nodes": [
+    {
+      "id": "eksctl",
+      "title": "eksctl",
+      "color": "blue",
+      "x": 30,
+      "y": 50,
+      "icon": "terminal",
+      "width": 240
+    },
+    {
+      "id": "cluster",
+      "title": "EKS cluster",
+      "color": "amber",
+      "x": 470,
+      "y": 50,
+      "icon": "container",
+      "width": 240
+    },
+    {
+      "id": "config",
+      "title": "~/.kube/config",
+      "color": "green",
+      "x": 30,
+      "y": 220,
+      "icon": "document",
+      "width": 240
+    },
+    {
+      "id": "kubectl",
+      "title": "kubectl",
+      "color": "blue",
+      "x": 470,
+      "y": 220,
+      "icon": "terminal",
+      "width": 240
+    }
+  ],
+  "edges": [
+    {
+      "from": "eksctl",
+      "to": "cluster",
+      "label": "Creates"
+    },
+    {
+      "from": "eksctl",
+      "to": "config",
+      "label": "Writes"
+    },
+    {
+      "from": "config",
+      "to": "kubectl",
+      "label": "Is read by"
+    },
+    {
+      "from": "kubectl",
+      "to": "cluster",
+      "label": "Connects"
+    }
+  ]
+}
