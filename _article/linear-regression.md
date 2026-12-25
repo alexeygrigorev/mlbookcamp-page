@@ -4,6 +4,7 @@ title: Linear Regression
 layout: article
 math: true
 draft: true
+redirect_to: https://mlwiki.org/Linear_Regression
 ---
 
 ## Normal Equation
