@@ -16,3 +16,6 @@ collections:
   article:
     output: true
     permalink: /:collection/:title
+
+plugins:
+  - jekyll-redirect-from
