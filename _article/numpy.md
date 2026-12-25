@@ -4,7 +4,7 @@ title: Introduction to NumPy
 description: Get to know NumPy in 10 minutes!
 image: img/articles/cover/numpy.jpg
 layout: article
-
+redirect_to: https://mlwiki.org/NumPy
 ---
 
 <img class="img-fluid" src="/img/articles/numpy/numpy_logo.png">
